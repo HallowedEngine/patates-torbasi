@@ -28,15 +28,21 @@ export default function Header() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <div className="text-2xl font-bold text-[#ff0000]">
-              Yemeksepeti
+            <div className="text-3xl">🥔</div>
+            <div className="flex flex-col">
+              <span className="text-xl font-bold text-[#FF8C42] leading-none">
+                Patates Torbası
+              </span>
+              <span className="text-xs text-[#8B4513] leading-none">
+                Lezzet Dolu
+              </span>
             </div>
           </Link>
 
           {/* Search and Location */}
           <div className="hidden md:flex items-center space-x-4 flex-1 max-w-2xl mx-8">
             <div className="flex items-center space-x-2 text-gray-600">
-              <MapPin className="w-5 h-5" />
+              <MapPin className="w-5 h-5 text-[#FF8C42]" />
               <span className="text-sm font-medium">İstanbul</span>
             </div>
             <div className="flex-1 relative">
@@ -44,26 +50,26 @@ export default function Header() {
               <input
                 type="text"
                 placeholder="Restoran veya yemek ara..."
-                className="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#ff0000] focus:border-transparent"
+                className="w-full pl-10 pr-4 py-2 border-2 border-[#E5D5C5] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FF8C42] focus:border-transparent"
               />
             </div>
           </div>
 
           {/* Right side actions */}
           <div className="flex items-center space-x-4">
-            <button className="hidden md:flex items-center space-x-2 px-4 py-2 text-gray-700 hover:text-[#ff0000] transition">
+            <button className="hidden md:flex items-center space-x-2 px-4 py-2 text-gray-700 hover:text-[#FF8C42] transition">
               <User className="w-5 h-5" />
               <span className="text-sm font-medium">Giriş Yap</span>
             </button>
 
             <Link
               href="/cart"
-              className="relative flex items-center space-x-2 px-4 py-2 bg-[#ff0000] text-white rounded-lg hover:bg-[#cc0000] transition"
+              className="relative flex items-center space-x-2 px-4 py-2 bg-[#FF8C42] text-white rounded-lg hover:bg-[#E67A2E] transition shadow-md"
             >
               <ShoppingCart className="w-5 h-5" />
               <span className="text-sm font-medium hidden sm:inline">Sepet</span>
               {itemCount > 0 && (
-                <span className="absolute -top-2 -right-2 bg-[#ffd500] text-[#ff0000] font-bold text-xs w-6 h-6 rounded-full flex items-center justify-center">
+                <span className="absolute -top-2 -right-2 bg-[#8B4513] text-white font-bold text-xs w-6 h-6 rounded-full flex items-center justify-center">
                   {itemCount}
                 </span>
               )}
@@ -78,7 +84,7 @@ export default function Header() {
             <input
               type="text"
               placeholder="Restoran veya yemek ara..."
-              className="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#ff0000] focus:border-transparent"
+              className="w-full pl-10 pr-4 py-2 border-2 border-[#E5D5C5] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FF8C42] focus:border-transparent"
             />
           </div>
         </div>

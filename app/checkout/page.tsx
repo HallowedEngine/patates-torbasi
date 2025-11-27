@@ -102,7 +102,7 @@ export default function CheckoutPage() {
                 {/* Delivery Information */}
                 <div className="bg-white rounded-lg shadow-sm p-6">
                   <h2 className="text-xl font-bold text-gray-900 mb-4 flex items-center">
-                    <MapPin className="w-5 h-5 mr-2 text-[#ff0000]" />
+                    <MapPin className="w-5 h-5 mr-2 text-[#FF8C42]" />
                     Teslimat Bilgileri
                   </h2>
 
@@ -119,7 +119,7 @@ export default function CheckoutPage() {
                           value={formData.name}
                           onChange={handleInputChange}
                           required
-                          className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#ff0000] focus:border-transparent"
+                          className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FF8C42] focus:border-transparent"
                           placeholder="Adınız ve soyadınız"
                         />
                       </div>
@@ -137,7 +137,7 @@ export default function CheckoutPage() {
                           value={formData.phone}
                           onChange={handleInputChange}
                           required
-                          className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#ff0000] focus:border-transparent"
+                          className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FF8C42] focus:border-transparent"
                           placeholder="0555 555 5555"
                         />
                       </div>
@@ -153,7 +153,7 @@ export default function CheckoutPage() {
                         onChange={handleInputChange}
                         required
                         rows={3}
-                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#ff0000] focus:border-transparent resize-none"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FF8C42] focus:border-transparent resize-none"
                         placeholder="Mahalle, sokak, bina no, daire no"
                       />
                     </div>
@@ -167,7 +167,7 @@ export default function CheckoutPage() {
                         value={formData.note}
                         onChange={handleInputChange}
                         rows={2}
-                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#ff0000] focus:border-transparent resize-none"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FF8C42] focus:border-transparent resize-none"
                         placeholder="Ekstra ketçap, kapıda bekleyeceğim vs."
                       />
                     </div>
@@ -177,19 +177,19 @@ export default function CheckoutPage() {
                 {/* Payment Method */}
                 <div className="bg-white rounded-lg shadow-sm p-6">
                   <h2 className="text-xl font-bold text-gray-900 mb-4 flex items-center">
-                    <Wallet className="w-5 h-5 mr-2 text-[#ff0000]" />
+                    <Wallet className="w-5 h-5 mr-2 text-[#FF8C42]" />
                     Ödeme Yöntemi
                   </h2>
 
                   <div className="space-y-3">
-                    <label className="flex items-center p-4 border-2 border-gray-300 rounded-lg cursor-pointer hover:border-[#ff0000] transition has-[:checked]:border-[#ff0000] has-[:checked]:bg-red-50">
+                    <label className="flex items-center p-4 border-2 border-gray-300 rounded-lg cursor-pointer hover:border-[#FF8C42] transition has-[:checked]:border-[#FF8C42] has-[:checked]:bg-red-50">
                       <input
                         type="radio"
                         name="paymentMethod"
                         value="CASH"
                         checked={formData.paymentMethod === 'CASH'}
                         onChange={handleInputChange}
-                        className="w-5 h-5 text-[#ff0000]"
+                        className="w-5 h-5 text-[#FF8C42]"
                       />
                       <div className="ml-3 flex-1">
                         <div className="font-semibold text-gray-900">Kapıda Nakit</div>
@@ -200,14 +200,14 @@ export default function CheckoutPage() {
                       <Wallet className="w-6 h-6 text-gray-400" />
                     </label>
 
-                    <label className="flex items-center p-4 border-2 border-gray-300 rounded-lg cursor-pointer hover:border-[#ff0000] transition has-[:checked]:border-[#ff0000] has-[:checked]:bg-red-50">
+                    <label className="flex items-center p-4 border-2 border-gray-300 rounded-lg cursor-pointer hover:border-[#FF8C42] transition has-[:checked]:border-[#FF8C42] has-[:checked]:bg-red-50">
                       <input
                         type="radio"
                         name="paymentMethod"
                         value="CREDIT_CARD"
                         checked={formData.paymentMethod === 'CREDIT_CARD'}
                         onChange={handleInputChange}
-                        className="w-5 h-5 text-[#ff0000]"
+                        className="w-5 h-5 text-[#FF8C42]"
                       />
                       <div className="ml-3 flex-1">
                         <div className="font-semibold text-gray-900">
@@ -220,14 +220,14 @@ export default function CheckoutPage() {
                       <CreditCard className="w-6 h-6 text-gray-400" />
                     </label>
 
-                    <label className="flex items-center p-4 border-2 border-gray-300 rounded-lg cursor-pointer hover:border-[#ff0000] transition has-[:checked]:border-[#ff0000] has-[:checked]:bg-red-50">
+                    <label className="flex items-center p-4 border-2 border-gray-300 rounded-lg cursor-pointer hover:border-[#FF8C42] transition has-[:checked]:border-[#FF8C42] has-[:checked]:bg-red-50">
                       <input
                         type="radio"
                         name="paymentMethod"
                         value="ONLINE"
                         checked={formData.paymentMethod === 'ONLINE'}
                         onChange={handleInputChange}
-                        className="w-5 h-5 text-[#ff0000]"
+                        className="w-5 h-5 text-[#FF8C42]"
                       />
                       <div className="ml-3 flex-1">
                         <div className="font-semibold text-gray-900">
@@ -282,21 +282,21 @@ export default function CheckoutPage() {
                     </div>
                     <div className="border-t pt-3 flex justify-between text-lg font-bold text-gray-900">
                       <span>Toplam</span>
-                      <span className="text-[#ff0000]">{total.toFixed(2)} ₺</span>
+                      <span className="text-[#FF8C42]">{total.toFixed(2)} ₺</span>
                     </div>
                   </div>
 
                   <button
                     type="submit"
                     disabled={loading}
-                    className="w-full bg-[#ff0000] text-white px-6 py-4 rounded-lg hover:bg-[#cc0000] transition font-bold disabled:bg-gray-300 disabled:cursor-not-allowed"
+                    className="w-full bg-[#FF8C42] text-white px-6 py-4 rounded-lg hover:bg-[#E67A2E] transition font-bold disabled:bg-gray-300 disabled:cursor-not-allowed"
                   >
                     {loading ? 'İşleniyor...' : 'Siparişi Onayla'}
                   </button>
 
                   <p className="text-xs text-center text-gray-500 mt-4">
                     Siparişi onaylayarak{' '}
-                    <a href="#" className="text-[#ff0000] hover:underline">
+                    <a href="#" className="text-[#FF8C42] hover:underline">
                       kullanım koşullarını
                     </a>{' '}
                     kabul etmiş olursunuz.

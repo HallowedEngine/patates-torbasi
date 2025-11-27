@@ -27,7 +27,7 @@ export default function RestaurantPage() {
       <div className="container mx-auto px-4 py-16 text-center">
         <div className="text-6xl mb-4">😞</div>
         <h1 className="text-2xl font-bold mb-2">Restoran bulunamadı</h1>
-        <Link href="/" className="text-[#ff0000] hover:underline">
+        <Link href="/" className="text-[#FF8C42] hover:underline">
           Ana sayfaya dön
         </Link>
       </div>
@@ -96,7 +96,7 @@ export default function RestaurantPage() {
               {/* Stats */}
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
                 <div className="flex items-center space-x-2">
-                  <Star className="w-5 h-5 fill-[#ffd500] text-[#ffd500]" />
+                  <Star className="w-5 h-5 fill-[#8B4513] text-[#8B4513]" />
                   <div>
                     <div className="font-bold text-gray-900">
                       {restaurant.rating.toFixed(1)}
@@ -152,7 +152,7 @@ export default function RestaurantPage() {
                   onClick={() => setSelectedCategory('all')}
                   className={`w-full text-left px-4 py-2 rounded-lg transition ${
                     selectedCategory === 'all'
-                      ? 'bg-[#ff0000] text-white'
+                      ? 'bg-[#FF8C42] text-white'
                       : 'hover:bg-gray-100 text-gray-700'
                   }`}
                 >
@@ -164,7 +164,7 @@ export default function RestaurantPage() {
                     onClick={() => setSelectedCategory(category.id)}
                     className={`w-full text-left px-4 py-2 rounded-lg transition ${
                       selectedCategory === category.id
-                        ? 'bg-[#ff0000] text-white'
+                        ? 'bg-[#FF8C42] text-white'
                         : 'hover:bg-gray-100 text-gray-700'
                     }`}
                   >
@@ -182,7 +182,7 @@ export default function RestaurantPage() {
               <select
                 value={selectedCategory}
                 onChange={(e) => setSelectedCategory(e.target.value)}
-                className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#ff0000]"
+                className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FF8C42]"
               >
                 <option value="all">Tüm Kategoriler</option>
                 {categories.map((category) => (
@@ -218,11 +218,11 @@ export default function RestaurantPage() {
       {getItemCount() > 0 && (
         <Link
           href="/cart"
-          className="fixed bottom-6 right-6 bg-[#ff0000] text-white px-6 py-4 rounded-full shadow-2xl hover:bg-[#cc0000] transition flex items-center space-x-3 animate-slide-up z-50"
+          className="fixed bottom-6 right-6 bg-[#FF8C42] text-white px-6 py-4 rounded-full shadow-2xl hover:bg-[#E67A2E] transition flex items-center space-x-3 animate-slide-up z-50"
         >
           <ShoppingCart className="w-6 h-6" />
           <span className="font-bold">Sepeti Görüntüle</span>
-          <span className="bg-white text-[#ff0000] px-3 py-1 rounded-full font-bold">
+          <span className="bg-white text-[#FF8C42] px-3 py-1 rounded-full font-bold">
             {getItemCount()}
           </span>
         </Link>
@@ -261,11 +261,11 @@ function MenuItemCard({ item, onAddToCart, quantity }: MenuItemCardProps) {
                 </p>
               )}
               <div className="flex items-center gap-2">
-                <span className="text-lg font-bold text-[#ff0000]">
+                <span className="text-lg font-bold text-[#FF8C42]">
                   {item.price.toFixed(2)} ₺
                 </span>
                 {item.isPopular && (
-                  <span className="text-xs bg-[#ffd500] text-gray-900 px-2 py-1 rounded-full font-semibold">
+                  <span className="text-xs bg-[#8B4513] text-gray-900 px-2 py-1 rounded-full font-semibold">
                     Popüler
                   </span>
                 )}
@@ -277,7 +277,7 @@ function MenuItemCard({ item, onAddToCart, quantity }: MenuItemCardProps) {
               disabled={!item.isAvailable}
               className={`flex items-center justify-center px-4 py-2 rounded-lg font-semibold transition ${
                 item.isAvailable
-                  ? 'bg-[#ff0000] text-white hover:bg-[#cc0000]'
+                  ? 'bg-[#FF8C42] text-white hover:bg-[#E67A2E]'
                   : 'bg-gray-200 text-gray-500 cursor-not-allowed'
               }`}
             >
@@ -292,7 +292,7 @@ function MenuItemCard({ item, onAddToCart, quantity }: MenuItemCardProps) {
             </button>
           </div>
           {quantity > 0 && (
-            <div className="mt-2 text-sm text-[#ff0000] font-semibold">
+            <div className="mt-2 text-sm text-[#FF8C42] font-semibold">
               Sepette: {quantity} adet
             </div>
           )}

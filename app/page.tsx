@@ -44,25 +44,30 @@ export default function Home() {
   };
 
   return (
-    <div className="bg-gray-50 min-h-screen">
+    <div className="bg-[#FFF8F0] min-h-screen">
       {/* Hero Section */}
-      <div className="bg-gradient-to-r from-[#ff0000] to-[#ff6b6b] text-white py-12">
-        <div className="container mx-auto px-4">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            Kapında, inanılmaz lezzetler!
+      <div className="bg-gradient-to-r from-[#FF8C42] via-[#FFA865] to-[#FFB87A] text-white py-16 relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+          <div className="text-9xl absolute top-4 left-10 rotate-12">🥔</div>
+          <div className="text-7xl absolute bottom-8 right-20 -rotate-12">🥔</div>
+          <div className="text-6xl absolute top-1/2 right-1/3">🥔</div>
+        </div>
+        <div className="container mx-auto px-4 relative z-10">
+          <h1 className="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg">
+            🥔 Taze Lezzetler, Hemen Kapında!
           </h1>
-          <p className="text-xl mb-6">
-            Binlerce restorandan dilediğini seç, kapına gelsin
+          <p className="text-xl md:text-2xl mb-6 drop-shadow">
+            Patates Torbası ile binlerce restorandan seç, mutluluğu torbala!
           </p>
-          <div className="flex gap-4 text-sm">
-            <div className="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg">
-              🚀 Hızlı Teslimat
+          <div className="flex flex-wrap gap-4 text-sm md:text-base">
+            <div className="bg-white/25 backdrop-blur-md px-6 py-3 rounded-full shadow-lg border-2 border-white/30">
+              🚀 Süper Hızlı Teslimat
             </div>
-            <div className="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg">
-              🎁 İlk Siparişe Özel İndirim
+            <div className="bg-white/25 backdrop-blur-md px-6 py-3 rounded-full shadow-lg border-2 border-white/30">
+              🌟 İlk Siparişe %25 İndirim
             </div>
-            <div className="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg">
-              ⭐ Güvenli Ödeme
+            <div className="bg-white/25 backdrop-blur-md px-6 py-3 rounded-full shadow-lg border-2 border-white/30">
+              🔒 %100 Güvenli Ödeme
             </div>
           </div>
         </div>
@@ -92,7 +97,7 @@ export default function Home() {
                   onClick={() => setSelectedDistrict('')}
                   className={`px-4 py-2 rounded-full text-sm transition ${
                     !selectedDistrict
-                      ? 'bg-[#ff0000] text-white'
+                      ? 'bg-[#FF8C42] text-white'
                       : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                   }`}
                 >
@@ -104,7 +109,7 @@ export default function Home() {
                     onClick={() => setSelectedDistrict(district)}
                     className={`px-4 py-2 rounded-full text-sm transition ${
                       selectedDistrict === district
-                        ? 'bg-[#ff0000] text-white'
+                        ? 'bg-[#FF8C42] text-white'
                         : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                     }`}
                   >
@@ -124,7 +129,7 @@ export default function Home() {
                     onClick={() => toggleCuisine(cuisine)}
                     className={`px-4 py-2 rounded-full text-sm transition ${
                       selectedCuisines.includes(cuisine)
-                        ? 'bg-[#ff0000] text-white'
+                        ? 'bg-[#FF8C42] text-white'
                         : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                     }`}
                   >
@@ -141,7 +146,7 @@ export default function Home() {
                   setSelectedCuisines([]);
                   setSelectedDistrict('');
                 }}
-                className="mt-4 text-sm text-[#ff0000] hover:underline"
+                className="mt-4 text-sm text-[#FF8C42] hover:underline"
               >
                 Filtreleri Temizle
               </button>

@@ -1,14 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --primary: #ff0000;
-  --primary-dark: #cc0000;
-  --primary-light: #ff6b6b;
-  --secondary: #ffd500;
-  --background: #f8f9fa;
-  --foreground: #1a1a1a;
+  /* Patates Torbası Renk Teması */
+  --primary: #FF8C42;        /* Turuncu - Patates kabuğu */
+  --primary-dark: #E67A2E;   /* Koyu turuncu */
+  --primary-light: #FFA865;  /* Açık turuncu */
+  --secondary: #8B4513;      /* Kahverengi - Toprak */
+  --accent: #4CAF50;         /* Yeşil - Taze */
+  --background: #FFF8F0;     /* Krem beyaz */
+  --foreground: #2D1B0E;     /* Koyu kahverengi */
   --card: #ffffff;
-  --border: #e5e7eb;
+  --border: #E5D5C5;
 }
 
 * {
@@ -46,7 +48,7 @@ select {
   padding: 0 1rem;
 }
 
-/* Custom scrollbar */
+/* Custom scrollbar - Patates teması */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
@@ -57,12 +59,12 @@ select {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #888;
+  background: #FF8C42;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #555;
+  background: #E67A2E;
 }
 
 /* Animations */
@@ -86,10 +88,23 @@ select {
   }
 }
 
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
 .animate-fade-in {
   animation: fadeIn 0.3s ease-in-out;
 }
 
 .animate-slide-up {
   animation: slideUp 0.3s ease-in-out;
+}
+
+.animate-bounce {
+  animation: bounce 2s infinite;
 }

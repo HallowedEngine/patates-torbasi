@@ -53,7 +53,7 @@ export default function RestaurantCard({ restaurant }: RestaurantCardProps) {
           <div className="flex items-center justify-between text-sm">
             <div className="flex items-center space-x-3">
               <div className="flex items-center space-x-1">
-                <Star className="w-4 h-4 fill-[#ffd500] text-[#ffd500]" />
+                <Star className="w-4 h-4 fill-[#8B4513] text-[#8B4513]" />
                 <span className="font-semibold text-gray-900">
                   {restaurant.rating.toFixed(1)}
                 </span>

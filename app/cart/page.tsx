@@ -31,7 +31,7 @@ export default function CartPage() {
           </p>
           <Link
             href="/"
-            className="inline-flex items-center space-x-2 bg-[#ff0000] text-white px-6 py-3 rounded-lg hover:bg-[#cc0000] transition font-semibold"
+            className="inline-flex items-center space-x-2 bg-[#FF8C42] text-white px-6 py-3 rounded-lg hover:bg-[#E67A2E] transition font-semibold"
           >
             <ArrowLeft className="w-5 h-5" />
             <span>Restoranları Keşfet</span>
@@ -109,7 +109,7 @@ export default function CartPage() {
                           </p>
                         )}
                         <div className="flex items-center justify-between">
-                          <span className="text-lg font-bold text-[#ff0000]">
+                          <span className="text-lg font-bold text-[#FF8C42]">
                             {(item.menuItem.price * item.quantity).toFixed(2)} ₺
                           </span>
 
@@ -184,7 +184,7 @@ export default function CartPage() {
                   </div>
                   <div className="border-t pt-3 flex justify-between text-lg font-bold text-gray-900">
                     <span>Toplam</span>
-                    <span className="text-[#ff0000]">{total.toFixed(2)} ₺</span>
+                    <span className="text-[#FF8C42]">{total.toFixed(2)} ₺</span>
                   </div>
                 </div>
 
@@ -200,7 +200,7 @@ export default function CartPage() {
                   href="/checkout"
                   className={`w-full flex items-center justify-center space-x-2 px-6 py-4 rounded-lg font-bold transition ${
                     canCheckout
-                      ? 'bg-[#ff0000] text-white hover:bg-[#cc0000]'
+                      ? 'bg-[#FF8C42] text-white hover:bg-[#E67A2E]'
                       : 'bg-gray-300 text-gray-500 cursor-not-allowed pointer-events-none'
                   }`}
                 >

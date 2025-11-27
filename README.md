@@ -1,8 +1,24 @@
-# 🍕 Yemeksepeti Clone
+# 🥔 Patates Torbası - Lezzet Dolu Yemek Sipariş Platformu
 
-Yemeksepeti'nin (Türkiye'nin önde gelen yemek sipariş platformu) tam özellikli bir klonudur. Modern web teknolojileri kullanılarak geliştirilmiştir.
+**Patates Torbası**, modern web teknolojileri kullanılarak geliştirilmiş, tam özellikli bir yemek sipariş platformudur. Yemeksepeti'ne benzer işlevsellik sunar ancak kendine özgü patates temalı branding'i ile öne çıkar!
 
-![Yemeksepeti Clone](https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&h=400&fit=crop)
+![Patates Torbası](https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&h=400&fit=crop)
+
+## 🎨 Marka Kimliği
+
+**Patates Torbası** - "Taze Lezzetler, Hemen Kapında!" sloganıyla Türkiye'nin en samimi ve güvenilir yemek sipariş platformu.
+
+### Renk Paleti
+- **Primary (Turuncu)**: `#FF8C42` - Patates kabuğu
+- **Secondary (Kahverengi)**: `#8B4513` - Toprak
+- **Accent (Yeşil)**: `#4CAF50` - Taze
+- **Background (Krem)**: `#FFF8F0` - Doğal
+- **Foreground**: `#2D1B0E` - Koyu kahve
+
+### Logo & Branding
+- 🥔 Patates emoji sembol olarak
+- Modern, samimi ve güvenilir
+- Doğal ve taze vurgusu
 
 ## ✨ Özellikler
 
@@ -32,28 +48,28 @@ Yemeksepeti'nin (Türkiye'nin önde gelen yemek sipariş platformu) tam özellik
   - Kapıda kredi kartı
   - Online ödeme
 - **Sipariş Özeti**: Detaylı tutar gösterimi
-- **Sipariş Takibi**: Sipariş numarası ile takip
+- **Sipariş Onayı**: Sipariş numarası ile takip
 
 ### 🎨 Kullanıcı Arayüzü
 - **Responsive Tasarım**: Mobil, tablet ve desktop uyumlu
-- **Modern UI/UX**: Yemeksepeti'nin orijinal tasarımına benzer
+- **Patates Temalı UI**: Turuncu-kahverengi renk şeması
 - **Smooth Animasyonlar**: Akıcı geçiş efektleri
-- **Loading States**: Kullanıcı dostu yükleme göstergeleri
-- **Toast Notifications**: Bildirim mesajları
+- **Modern Tasarım**: Glassmorphism ve gradient efektler
+- **Özel Hero Section**: Patates emoji animasyonlu
 
 ## 🚀 Teknoloji Stack
 
 ### Frontend
-- **Next.js 14+** - React framework (App Router)
+- **Next.js 16** - React framework (App Router, Turbopack)
 - **TypeScript** - Type-safe kod geliştirme
-- **Tailwind CSS** - Utility-first CSS framework
-- **Zustand** - State management
+- **Tailwind CSS 4** - Utility-first CSS framework
+- **Zustand** - State management (cart)
 - **Lucide React** - Modern icon kütüphanesi
 
 ### Backend & Database (Hazır)
 - **Prisma ORM** - Database schema ve type generation
 - **SQLite** - Development database
-- **PostgreSQL** - Production ready schema
+- **PostgreSQL Ready** - Production schema hazır
 
 ### DevOps & Tools
 - **ESLint** - Code linting
@@ -70,7 +86,7 @@ Yemeksepeti'nin (Türkiye'nin önde gelen yemek sipariş platformu) tam özellik
 
 1. **Repository'yi klonlayın**
 ```bash
-git clone https://github.com/yourusername/patates-torbasi.git
+git clone <your-repo-url>
 cd patates-torbasi
 ```
 
@@ -79,10 +95,10 @@ cd patates-torbasi
 npm install
 ```
 
-3. **Environment variables ayarlayın**
+3. **Environment variables kontrol edin**
 ```bash
 # .env dosyası zaten hazır
-# İsterseniz değerleri güncelleyebilirsiniz
+cat .env
 ```
 
 4. **Development server'ı başlatın**
@@ -104,24 +120,22 @@ patates-torbasi/
 │   ├── checkout/                # Sipariş tamamlama
 │   ├── restaurant/[slug]/       # Restoran detay sayfası
 │   ├── layout.tsx               # Root layout
-│   ├── page.tsx                 # Ana sayfa
-│   └── globals.css              # Global stiller
+│   ├── page.tsx                 # Ana sayfa (Hero + Listing)
+│   └── globals.css              # Global stiller (Patates teması)
 ├── components/                   # React componentleri
 │   ├── layout/
-│   │   └── Header.tsx           # Header/Navbar
+│   │   └── Header.tsx           # Header (Patates Torbası logo)
 │   ├── restaurant/
 │   │   └── RestaurantCard.tsx   # Restoran kartı
-│   ├── cart/                    # Sepet componentleri
 │   └── ui/                      # Genel UI componentleri
 ├── lib/                         # Utility fonksiyonlar
 │   ├── store.ts                 # Zustand store (sepet)
-│   └── mock-data.ts             # Mock restoran verileri
+│   └── mock-data.ts             # Mock restoran verileri (6 restoran)
 ├── types/                       # TypeScript type tanımları
 │   └── index.ts                 # Tüm type'lar
 ├── prisma/                      # Database schema
 │   └── schema.prisma            # Prisma schema
 ├── public/                      # Statik dosyalar
-│   └── images/                  # Görseller
 ├── .env                         # Environment variables
 ├── next.config.ts               # Next.js konfigürasyonu
 ├── tailwind.config.ts           # Tailwind konfigürasyonu
@@ -129,68 +143,59 @@ patates-torbasi/
 └── package.json                 # Proje bağımlılıkları
 ```
 
-## 🎯 Özellik Detayları
+## 🎯 Sayfa Detayları
 
 ### Ana Sayfa (/)
-- Tüm restoranların listelenmesi
-- Mutfak türüne göre filtreleme (Burger, Pizza, Sushi, vs.)
-- Semte göre filtreleme
-- Arama fonksiyonu
-- Rating ve teslimat bilgileri
-- Hero section
+- **Hero Section**: Patates temalı gradient background, animasyonlu emoji'ler
+- **Restoran Listesi**: Grid layout, 6 örnek restoran
+- **Filtreler**: Mutfak türü (Burger, Pizza, Sushi, etc.) ve semt filtreleme
+- **Responsive**: Mobil uyumlu filtre gösterimi
 
 ### Restoran Detay (/restaurant/[slug])
-- Restoran bilgileri ve istatistikleri
-- Kategorilere ayrılmış menü
-- Ürün detayları ve fotoğrafları
-- Sepete ekleme fonksiyonu
-- Dinamik kategori filtresi
-- Sticky sepet butonu
+- **Kapak Görseli**: Büyük header image
+- **Restoran Bilgileri**: Rating, teslimat süresi, adres
+- **Kategorili Menü**: Sidebar navigasyon (desktop) veya dropdown (mobile)
+- **Ürün Kartları**: Görsel, açıklama, fiyat, "Sepete Ekle" butonu
+- **Sticky Cart Button**: Sepet dolduğunda görünen floating button
 
 ### Sepet (/cart)
-- Sepetteki ürünlerin listesi
-- Miktar güncelleme (+/-)
-- Ürün silme
-- Ara toplam ve toplam hesaplama
-- Teslimat ücreti gösterimi
-- Minimum sipariş kontrolü
-- Sepeti temizleme
+- **Sepet Listesi**: Ürün görselleri, miktar kontrolü
+- **Restoran Bilgisi**: Hangi restorandan sipariş verildiği
+- **Fiyat Hesaplama**: Ara toplam, teslimat ücreti, genel toplam
+- **Minimum Sipariş Kontrolü**: Otomatik doğrulama
+- **Sepeti Temizle**: Confirmation dialog ile
 
 ### Checkout (/checkout)
-- Teslimat bilgileri formu (Ad, telefon, adres)
-- Sipariş notu
-- Ödeme yöntemi seçimi
-- Sipariş özeti
-- Form validasyonu
-- Sipariş tamamlama
+- **Kişisel Bilgiler**: Ad, telefon, adres formu
+- **Sipariş Notu**: Opsiyonel not alanı
+- **Ödeme Yöntemi**: Radio button ile seçim (Nakit/Kart/Online)
+- **Sipariş Özeti**: Sidebar'da özet bilgi
+- **Form Validasyonu**: Required field kontrolü
+- **Sipariş Onayı**: Success mesajı ve sipariş numarası
 
-## 🎨 Tasarım
+## 🎨 Tasarım Felsefesi
 
-Yemeksepeti'nin orijinal tasarımına sadık kalınarak oluşturulmuştur:
+**Patates Torbası**, doğal, samimi ve güvenilir bir marka kimliği sunar:
 
-- **Renk Paleti**:
-  - Primary: `#ff0000` (Kırmızı)
-  - Secondary: `#ffd500` (Sarı)
-  - Background: `#f8f9fa`
-  - Text: `#1a1a1a`
-
-- **Typography**: System font stack (San Francisco, Segoe UI, Roboto)
-- **Spacing**: Tailwind'in spacing scale'i
-- **Border Radius**: Rounded-lg (8px) - modern ve yumuşak köşeler
+1. **Renk Seçimi**: Patates kabuğundan esinlenilen turuncu tonları, toprak rengini çağrıştıran kahverengi
+2. **Typography**: Modern, okunabilir system font stack
+3. **Spacing**: Geniş, havadar layout
+4. **Animasyonlar**: Dikkat dağıtmayan, smooth geçişler
+5. **Iconography**: Lucide React ile minimal, net ikonlar
+6. **Branding**: 🥔 emoji sembol olarak, her yerde tutarlı kullanım
 
 ## 📱 Responsive Tasarım
 
-- **Mobile First**: Önce mobil için tasarlandı
-- **Breakpoints**:
-  - `sm`: 640px (Tablets)
-  - `md`: 768px (Small laptops)
-  - `lg`: 1024px (Desktops)
-  - `xl`: 1280px (Large screens)
+**Mobile First** yaklaşımı ile tasarlandı:
+
+- **Mobile (< 640px)**: Stack layout, drawer menüler, simplified UI
+- **Tablet (640px - 1024px)**: 2-column grid, adaptive spacing
+- **Desktop (> 1024px)**: 3-column grid, sidebar navigasyon, full features
 
 ## 🔧 Geliştirme Komutları
 
 ```bash
-# Development server
+# Development server (Turbopack ile hızlı)
 npm run dev
 
 # Production build
@@ -210,79 +215,70 @@ npx tsc --noEmit
 
 ### Vercel (Önerilen)
 ```bash
-# Vercel CLI ile deploy
 npm i -g vercel
 vercel
 ```
 
 ### Diğer Platformlar
-- Netlify
-- Railway
-- DigitalOcean
-- AWS Amplify
+- **Netlify**: Otomatik deploy
+- **Railway**: Full-stack deploy
+- **DigitalOcean**: VPS deployment
+- **AWS Amplify**: Managed hosting
 
 ## 🔐 Environment Variables
 
 ```env
-# Database (Gelecek geliştirmeler için)
 DATABASE_URL="file:./dev.db"
-
-# NextAuth (Kullanıcı girişi için)
 NEXTAUTH_URL="http://localhost:3000"
-NEXTAUTH_SECRET="your-secret-key"
-
-# App
-NEXT_PUBLIC_APP_NAME="Yemeksepeti Clone"
+NEXTAUTH_SECRET="patates-torbasi-secret-key-2024"
+NEXT_PUBLIC_APP_NAME="Patates Torbası"
 NEXT_PUBLIC_APP_URL="http://localhost:3000"
+NEXT_PUBLIC_BRAND_SLOGAN="Lezzet Dolu"
 ```
 
 ## 📊 Veri Modeli
 
-### Restaurant
-- id, name, slug, description
-- image, coverImage, logo
-- address, phone, email
-- cuisine (array)
-- rating, reviewCount
-- deliveryTime, minimumOrder, deliveryFee
-- isOpen, district, city
+Prisma schema ile tanımlanmış ilişkisel database:
 
-### MenuItem
-- id, name, description, price
-- image, isAvailable, isPopular
-- restaurantId, categoryId
-
-### Category
-- id, name, description
-- restaurantId, sortOrder
-
-### Order
-- id, orderNumber, status
-- userId, restaurantId
-- subtotal, deliveryFee, total
-- deliveryAddress, deliveryPhone
-- paymentMethod, isPaid
-- items (OrderItem[])
+### Temel Modeller
+- **User**: Kullanıcı bilgileri ve rolleri
+- **Restaurant**: Restoran detayları, rating, teslimat bilgileri
+- **MenuItem**: Menü ürünleri, fiyat, kategori
+- **Category**: Menü kategorileri
+- **Order**: Sipariş detayları, durum, ödeme
+- **OrderItem**: Sipariş kalemleri
+- **Review**: Restoran yorumları ve puanlar
+- **Favorite**: Favori restoranlar
 
 ## 🎯 Gelecek Geliştirmeler
 
-- [ ] Kullanıcı girişi ve kaydı (NextAuth.js)
-- [ ] Gerçek database entegrasyonu (PostgreSQL)
-- [ ] Admin paneli (restoran yönetimi)
-- [ ] Restoran dashboard (sipariş yönetimi)
-- [ ] Gerçek zamanlı sipariş takibi
-- [ ] Yorum ve değerlendirme sistemi
-- [ ] Favori restoranlar
+### Fase 1 - Kullanıcı Özellikleri
+- [ ] NextAuth.js ile kullanıcı girişi
+- [ ] Profil yönetimi
 - [ ] Sipariş geçmişi
-- [ ] Kupon ve indirim sistemi
-- [ ] Ödeme gateway entegrasyonu (Stripe, PayPal)
-- [ ] Email bildirimleri
-- [ ] Push notifications
-- [ ] PWA support
+- [ ] Favori restoranlar
+- [ ] Adres defteri
+
+### Fase 2 - Restoran Özellikleri
+- [ ] Restoran admin paneli
+- [ ] Sipariş yönetimi dashboard
+- [ ] Menü CRUD işlemleri
+- [ ] İstatistikler ve raporlar
+
+### Fase 3 - Ödeme & Entegrasyonlar
+- [ ] Stripe entegrasyonu
+- [ ] İyzico entegrasyonu
+- [ ] Email bildirimleri (Resend)
+- [ ] SMS bildirimleri
+
+### Fase 4 - İleri Özellikler
+- [ ] Gerçek zamanlı sipariş takibi (WebSocket)
 - [ ] Google Maps entegrasyonu
-- [ ] Çoklu dil desteği
+- [ ] PWA support
 - [ ] Dark mode
-- [ ] SEO optimizasyonu
+- [ ] Çoklu dil desteği
+- [ ] Kupon ve indirim sistemi
+- [ ] Puan sistemi
 
 ## 🤝 Katkıda Bulunma
 
@@ -292,26 +288,48 @@ NEXT_PUBLIC_APP_URL="http://localhost:3000"
 4. Push yapın (`git push origin feature/amazing-feature`)
 5. Pull Request açın
 
-## 📝 License
+## 📝 Commit Mesaj Formatı
 
-Bu proje eğitim amaçlıdır. Ticari kullanım için izin gereklidir.
+```
+feat: Yeni özellik ekleme
+fix: Bug düzeltme
+docs: Dokümantasyon güncelleme
+style: Stil değişiklikleri (format, noktalama)
+refactor: Code refactoring
+test: Test ekleme/güncelleme
+chore: Build process, dependencies
+```
 
-## 📞 İletişim
+## 📄 License
 
-- **Developer**: Your Name
-- **Email**: your.email@example.com
-- **GitHub**: [@yourusername](https://github.com/yourusername)
+Bu proje eğitim amaçlıdır. MIT License altında lisanslanmıştır.
+
+## 📞 İletişim & Destek
+
+- **GitHub Issues**: Bug report ve feature request için
+- **Discussions**: Genel sorular ve tartışmalar için
 
 ## 🙏 Teşekkürler
 
-- [Next.js](https://nextjs.org/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [Zustand](https://github.com/pmndrs/zustand)
-- [Lucide Icons](https://lucide.dev/)
-- [Unsplash](https://unsplash.com/) - Görsel kaynağı
+Bu proje aşağıdaki harika teknolojiler kullanılarak geliştirilmiştir:
+
+- [Next.js](https://nextjs.org/) - React Framework
+- [Tailwind CSS](https://tailwindcss.com/) - CSS Framework
+- [Zustand](https://github.com/pmndrs/zustand) - State Management
+- [Prisma](https://www.prisma.io/) - ORM
+- [Lucide Icons](https://lucide.dev/) - Icon Library
+- [Unsplash](https://unsplash.com/) - Fotoğraf Kaynağı
 
 ---
 
+<div align="center">
+
+### 🥔 Patates Torbası - Lezzet Dolu
+
+**Made with ❤️ and 🥔 in Turkey**
+
 ⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın!
 
-**Made with ❤️ and ☕**
+[Demo](http://localhost:3000) · [Dokümantasyon](#) · [Bug Bildirin](../../issues)
+
+</div>
